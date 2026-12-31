@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AA Noor appliance repair</title>
+<meta name="claude:search" content="A one-page website for an appliance repair company in Northern Virginia. Visitors read about washer, dryer, refrigerator, oven and range repair, see the service area and customer feedback, and call or fill in an estimate request. Bright cobalt blue with a drawn kitchen line-up of appliances, like a local home-services business site.">
+<meta name="description" content="AA Noor Enterprises LLC repairs and installs washers, dryers, refrigerators, ovens, gas ranges and electric stoves across Northern Virginia. Call (571) 466-8622 or request an online estimate.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231546c9'/%3E%3Ccircle cx='32' cy='32' r='11' fill='%23ffd23f'/%3E%3Cg stroke='%23ffd23f' stroke-width='4' stroke-linecap='round'%3E%3Cpath d='M32 9v7M32 48v7M9 32h7M48 32h7M16 16l5 5M43 43l5 5M48 16l-5 5M21 43l-5 5'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "AA Noor Enterprises LLC",
+  "description": "Appliance repair and installation in Northern Virginia.",
+  "telephone": "+1-571-466-8622",
+  "priceRange": "$$",
+  "areaServed": ["Fairfax County, VA", "Loudoun County, VA", "Prince William County, VA", "Arlington, VA", "Alexandria, VA", "Stafford County, VA"],
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "09:30",
+    "closes": "17:00"
+  }]
+}
+</script>
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1220);
+--ink:light-dark(#0f1b2d,#e8eefb);
+--soft:light-dark(#4a5870,#a9b6cf);
+--zone:light-dark(#eef3ff,#121c31);
+--line:light-dark(#d9e2f3,#24314d);
+--blue:light-dark(#1546c9,#1a3fae);
+--blue2:light-dark(#0e2f8f,#0c1d55);
+--sun:#ffd23f;
+--card:light-dark(#ffffff,#141f37)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,system-ui,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800}
+h3{font-size:20px;font-weight:600}
+p{margin:0}
+a{color:inherit}
+img,svg{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.lead{font-size:18px;color:var(--soft);max-width:62ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:12px;font:600 16px/1 Inter,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.sun{background:var(--sun);color:#10204a}
+.ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.solid{background:var(--blue);color:#fff}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--blue2);color:#fff;padding:0 max(5vw,16px)}
+.bar{display:flex;align-items:center;gap:20px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 19px/1 Archivo,sans-serif;white-space:nowrap}
+.logo small{display:block;font:500 12px/1.3 Inter,sans-serif;opacity:.8}
+nav{display:flex;gap:4px;margin-left:auto}
+nav a{padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:500;opacity:.9}
+nav a:hover{background:rgba(255,255,255,.1)}
+.hcall{white-space:nowrap}
+@media(max-width:900px){nav{display:none}.hcall{margin-left:auto}}
+@media(max-width:440px){.hcall span{display:none}}
+
+/* hero */
+.hero{background:var(--blue);color:#fff;padding-top:clamp(36px,5vw,72px);padding-bottom:0;overflow:hidden}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:end}
+.htext{padding-bottom:clamp(36px,5vw,72px)}
+.hero h1{font-size:clamp(36px,5.4vw,58px);font-weight:800}
+.hero .lead{color:#dbe5ff}
+.rating{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.12);border-radius:999px;padding:6px 14px 6px 8px;margin-bottom:20px;font-weight:500}
+.stars{color:var(--sun);letter-spacing:2px;font-size:17px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:26px;color:#dbe5ff;font-size:15px}
+.facts b{color:#fff;font-weight:600}
+.art{align-self:end;margin-right:calc(-1 * max(5vw,16px))}
+.art svg{display:block;width:100%;height:auto}
+@media(max-width:820px){.hgrid{grid-template-columns:minmax(0,1fr)}.htext{padding-bottom:8px}.art{margin-left:calc(-1 * max(5vw,16px))}}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px;margin-top:36px}
+.svc article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.svc svg{width:52px;height:52px;margin-bottom:14px}
+.svc p{color:var(--soft);margin-top:8px;font-size:15.5px}
+
+/* steps */
+.zone{background:var(--zone)}
+.steps{padding:0;margin-bottom:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:34px;counter-reset:s}
+.steps li{list-style:none;background:var(--card);border-radius:16px;padding:22px;border:1px solid var(--line)}
+.steps li::before{counter-increment:s;content:"Step " counter(s);display:inline-block;font-weight:600;font-size:14px;color:var(--blue);background:var(--zone);border-radius:999px;padding:4px 12px;margin-bottom:12px}
+:root[data-theme=dark] .steps li::before{color:var(--sun)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .steps li::before{color:var(--sun)}}
+.steps p{color:var(--soft);margin-top:6px}
+
+/* reviews */
+.rgrid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(24px,4vw,56px);align-items:start}
+.score{background:var(--blue);color:#fff;border-radius:20px;padding:28px}
+.score .big{font:800 clamp(64px,9vw,96px)/1 Archivo,sans-serif}
+.score p{color:#dbe5ff;margin-top:8px}
+.score .btn{margin-top:22px}
+.themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.themes article{border-left:4px solid var(--sun);padding:6px 0 6px 18px}
+.themes p{color:var(--soft);margin-top:6px}
+.note{font-size:13px;color:var(--soft);margin-top:18px}
+@media(max-width:820px){.rgrid{grid-template-columns:minmax(0,1fr)}}
+
+/* area */
+.agrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.chips span{background:var(--zone);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:500;font-size:15px}
+.counties{display:grid;gap:10px}
+.counties div{display:flex;justify-content:space-between;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-weight:600}
+.counties small{color:var(--soft);font-weight:400;text-align:right}
+@media(max-width:820px){.agrid{grid-template-columns:minmax(0,1fr)}}
+
+/* estimate */
+.est{background:var(--blue2);color:#fff}
+.egrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(24px,4vw,56px)}
+.est .lead{color:#c9d6f7}
+.contact{margin-top:28px;display:grid;gap:16px}
+.contact div{display:flex;flex-direction:column}
+.contact span{color:#c9d6f7;font-size:14px}
+.contact a,.contact b{font:600 20px/1.3 Archivo,sans-serif;text-decoration:none}
+form{background:var(--card);color:var(--ink);border-radius:20px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+form .full{grid-column:1/-1}
+label{display:flex;flex-direction:column;gap:6px;font-weight:600;font-size:14px}
+input,select,textarea{font:16px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:12px;min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+form .btn{width:100%}
+#msg{font-size:15px;color:var(--soft)}
+#msg.ok{color:light-dark(#0b6b3a,#6fe0a2);font-weight:500}
+@media(max-width:820px){.egrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}}
+
+/* footer */
+footer{background:#081436;color:#c9d6f7;font-size:15px}
+.fgrid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
+footer b{color:#fff}
+.mobilecall{display:none}
+@media(max-width:700px){
+ .mobilecall{display:flex;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:30;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+ footer{padding-bottom:96px}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap bar">
+  <a class="logo" href="#top" aria-label="AA Noor Enterprises, back to top">
+   <svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1546c9"/><circle cx="32" cy="32" r="11" fill="#ffd23f"/><g stroke="#ffd23f" stroke-width="4" stroke-linecap="round"><path d="M32 9v7M32 48v7M9 32h7M48 32h7M16 16l5 5M43 43l5 5M48 16l-5 5M21 43l-5 5"/></g></svg>
+   <span>AA Noor<small>Appliance repair</small></span>
+  </a>
+  <nav aria-label="Main">
+   <a href="#services">Services</a>
+   <a href="#how">How it works</a>
+   <a href="#reviews">Reviews</a>
+   <a href="#area">Service area</a>
+   <a href="#estimate">Estimate</a>
+  </nav>
+  <a class="btn sun hcall" href="tel:+15714668622" aria-label="Call (571) 466-8622">
+   <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+   <span>(571) 466-8622</span>
+  </a>
+ </div>
+</header>
+
+<main id="top">
+<section class="band hero">
+ <div class="wrap hgrid">
+  <div class="htext">
+   <div class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span>4.5 on Google · 81 reviews</span></div>
+   <h1>Appliance repair across Northern Virginia</h1>
+   <p class="lead">AA Noor Enterprises repairs and installs washers, dryers, refrigerators, ovens, gas ranges and electric stoves. Book an appointment by phone, or send us the details for an online estimate.</p>
+   <div class="cta">
+    <a class="btn sun" href="tel:+15714668622">Call (571) 466-8622</a>
+    <a class="btn ghost" href="#estimate">Request an estimate</a>
+   </div>
+   <div class="facts">
+    <span><b>Mon to Sat</b> 9:30 AM to 5 PM</span>
+    <span><b>By appointment</b></span>
+    <span><b>Online estimates</b></span>
+   </div>
+  </div>
+
+  <div class="art" aria-hidden="true">
+   <svg viewBox="0 0 640 460">
+    <defs>
+     <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd23f" stop-opacity=".55"/><stop offset="1" stop-color="#ffd23f" stop-opacity="0"/></radialGradient>
+     <linearGradient id="steel" x1="0" x2="1"><stop offset="0" stop-color="#f4f7fc"/><stop offset="1" stop-color="#c9d2e2"/></linearGradient>
+     <linearGradient id="steelD" x1="0" x2="1"><stop offset="0" stop-color="#d7deeb"/><stop offset="1" stop-color="#a9b5ca"/></linearGradient>
+     <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b3b5c"/><stop offset="1" stop-color="#121c33"/></linearGradient>
+     <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc3ff"/><stop offset="1" stop-color="#2d77e6"/></linearGradient>
+     <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e55e0"/><stop offset="1" stop-color="#1546c9"/></linearGradient>
+    </defs>
+    <!-- back wall and glow -->
+    <rect width="640" height="460" fill="url(#wall)"/>
+    <circle cx="430" cy="120" r="210" fill="url(#glow)"/>
+    <g stroke="#ffd23f" stroke-opacity=".35" stroke-width="6" stroke-linecap="round">
+     <path d="M430 6v34M430 200v20M318 120h30M512 120h34M352 42l20 20M488 178l20 20M508 42l-20 20M372 178l-20 20"/>
+    </g>
+    <circle cx="430" cy="120" r="44" fill="#ffd23f" opacity=".9"/>
+    <!-- counter backsplash tiles -->
+    <g fill="#ffffff" opacity=".06"><rect x="0" y="230" width="640" height="4"/><rect x="0" y="290" width="640" height="4"/></g>
+    <!-- floor -->
+    <rect y="408" width="640" height="52" fill="#0e2f8f"/>
+    <ellipse cx="330" cy="412" rx="300" ry="10" fill="#081f66" opacity=".6"/>
+
+    <!-- refrigerator -->
+    <g>
+     <rect x="40" y="96" width="172" height="314" rx="14" fill="url(#steel)"/>
+     <rect x="126" y="96" width="86" height="314" rx="0" fill="url(#steelD)" opacity=".55"/>
+     <rect x="40" y="96" width="172" height="314" rx="14" fill="none" stroke="#8d9ab3" stroke-width="2"/>
+     <line x1="126" y1="104" x2="126" y2="404" stroke="#8d9ab3" stroke-width="3"/>
+     <rect x="112" y="150" width="6" height="110" rx="3" fill="#7c8aa6"/>
+     <rect x="134" y="150" width="6" height="110" rx="3" fill="#7c8aa6"/>
+     <!-- ice dispenser -->
+     <rect x="58" y="150" width="44" height="66" rx="8" fill="url(#glass)"/>
+     <rect x="72" y="166" width="16" height="22" rx="3" fill="#3b4d73"/>
+     <rect x="66" y="198" width="28" height="6" rx="3" fill="#6fb8ff"/>
+     <rect x="46" y="100" width="6" height="304" rx="3" fill="#fff" opacity=".6"/>
+     <rect x="54" y="410" width="24" height="6" fill="#5b6780"/><rect x="174" y="410" width="24" height="6" fill="#5b6780"/>
+    </g>
+
+    <!-- range -->
+    <g>
+     <rect x="236" y="214" width="170" height="196" rx="10" fill="url(#steel)" stroke="#8d9ab3" stroke-width="2"/>
+     <rect x="236" y="204" width="170" height="26" rx="6" fill="#26324d"/>
+     <!-- flames -->
+     <g fill="#58a6ff"><path d="M272 204c-5-6 0-12 4-15 0 5 6 7 4 15z"/><path d="M366 204c-5-6 0-12 4-15 0 5 6 7 4 15z"/></g>
+     <g fill="#ffd23f" opacity=".85"><path d="M274 204c-2-3 0-6 2-7 0 3 3 4 2 7z"/><path d="M368 204c-2-3 0-6 2-7 0 3 3 4 2 7z"/></g>
+     <rect x="236" y="196" width="170" height="10" rx="4" fill="#3a4665"/>
+     <!-- control panel -->
+     <rect x="236" y="230" width="170" height="30" fill="#e7ecf5"/>
+     <g fill="#3a4665"><circle cx="258" cy="245" r="7"/><circle cx="282" cy="245" r="7"/><circle cx="362" cy="245" r="7"/><circle cx="386" cy="245" r="7"/></g>
+     <rect x="302" y="238" width="40" height="14" rx="3" fill="#121c33"/>
+     <rect x="308" y="242" width="28" height="6" rx="2" fill="#6fe0a2"/>
+     <!-- oven door -->
+     <rect x="252" y="290" width="138" height="96" rx="8" fill="url(#glass)"/>
+     <rect x="252" y="270" width="138" height="8" rx="4" fill="#7c8aa6"/>
+     <rect x="266" y="302" width="110" height="10" rx="5" fill="#ffffff" opacity=".12"/>
+     <rect x="268" y="342" width="106" height="26" rx="4" fill="#ff8a3d" opacity=".35"/>
+    </g>
+
+    <!-- washer -->
+    <g>
+     <rect x="430" y="246" width="164" height="164" rx="12" fill="url(#steel)" stroke="#8d9ab3" stroke-width="2"/>
+     <rect x="430" y="246" width="164" height="34" rx="12" fill="#e7ecf5"/>
+     <rect x="442" y="256" width="52" height="14" rx="4" fill="#c9d2e2"/>
+     <circle cx="566" cy="263" r="9" fill="#3a4665"/>
+     <circle cx="512" cy="344" r="54" fill="#8d9ab3"/>
+     <circle cx="512" cy="344" r="44" fill="url(#glass)"/>
+     <path d="M470 352c14-8 28 8 42 0s28-8 42 0v4a42 42 0 0 1-84 0z" fill="url(#water)"/>
+     <circle cx="497" cy="328" r="8" fill="#fff" opacity=".18"/>
+     <rect x="444" y="410" width="22" height="6" fill="#5b6780"/><rect x="558" y="410" width="22" height="6" fill="#5b6780"/>
+    </g>
+
+    <!-- toolbox -->
+    <g transform="translate(600 360)">
+     <rect x="-46" y="20" width="70" height="34" rx="6" fill="#ffd23f"/>
+     <rect x="-46" y="20" width="70" height="10" rx="5" fill="#f0b90f"/>
+     <path d="M-22 20v-8h22v8" fill="none" stroke="#7a5a00" stroke-width="5" stroke-linejoin="round"/>
+     <rect x="-14" y="34" width="6" height="8" rx="2" fill="#7a5a00"/>
+    </g>
+   </svg>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="services">
+ <div class="wrap">
+  <h2>What we fix</h2>
+  <p class="lead">Repairs and installation for the appliances you use every day. Tell us the brand and what it's doing, and we'll take it from there.</p>
+  <div class="svc" id="svc"></div>
+ </div>
+</section>
+
+<section class="band zone" id="how">
+ <div class="wrap">
+  <h2>How a repair works</h2>
+  <p class="lead">Every visit is booked ahead, so the technician arrives ready for your appliance.</p>
+  <ol class="steps">
+   <li><h3>Call or send a request</h3><p>Phone us or use the estimate form with your appliance, brand and the problem you're seeing.</p></li>
+   <li><h3>Pick an appointment</h3><p>We set a time that works for you, Monday through Saturday.</p></li>
+   <li><h3>Diagnosis and repair</h3><p>The technician finds the cause, explains the fix and gets your appliance working again.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band" id="reviews">
+ <div class="wrap rgrid">
+  <div class="score">
+   <div class="big">4.5</div>
+   <div class="stars" aria-hidden="true">★★★★★</div>
+   <p>From 81 Google reviews, 70 of them five stars.</p>
+   <a class="btn sun" href="https://www.google.com/maps/place/AA+NOOR+ENTERPRISES+LLC/@38.7696235,-77.3392775,10z/data=!3m1!4b1!4m6!3m5!1s0x89b656e11f7c1aff:0xc6d2563fccb86890!8m2!3d38.7696235!4d-77.3392775!16s%2Fg%2F11b7lsjwqd" target="_blank" rel="noopener">Read reviews on Google</a>
+  </div>
+  <div>
+   <h2>What customers mention most</h2>
+   <p class="lead" style="margin-bottom:28px">Common themes from our Google reviews, in our own words.</p>
+   <div class="themes" id="themes"></div>
+   <p class="note">Summary of public Google reviews as of December 2026.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band zone" id="area">
+ <div class="wrap agrid">
+  <div>
+   <h2>Serving Northern Virginia</h2>
+   <p class="lead">We're based near Fairfax Station and visit homes from Leesburg down to Stafford. Not sure if you're in range? Give us a call.</p>
+   <div class="chips" id="towns"></div>
+  </div>
+  <div class="counties" id="counties"></div>
+ </div>
+</section>
+
+<section class="band est" id="estimate">
+ <div class="wrap egrid">
+  <div>
+   <h2>Request an estimate</h2>
+   <p class="lead">Send the details and we'll get back to you with an estimate and a time for the visit. For anything urgent, calling is fastest.</p>
+   <div class="contact">
+    <div><span>Phone</span><a href="tel:+15714668622">(571) 466-8622</a></div>
+    <div><span>Hours</span><b>Mon to Sat, 9:30 AM to 5 PM</b></div>
+    <div><span>Visits</span><b>By appointment only</b></div>
+   </div>
+  </div>
+  <form id="form" novalidate>
+   <label>Your name<input id="f-name" name="name" autocomplete="name" required></label>
+   <label>Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel" required></label>
+   <label class="full">Email<input id="f-email" name="email" type="email" autocomplete="email"></label>
+   <label>Appliance
+    <select id="f-appliance" name="appliance" required>
+     <option value="">Choose one</option>
+     <option>Refrigerator or ice maker</option>
+     <option>Washer</option>
+     <option>Dryer</option>
+     <option>Oven or range (gas)</option>
+     <option>Oven or range (electric)</option>
+     <option>Dishwasher</option>
+     <option>Microwave</option>
+     <option>Installation</option>
+     <option>Something else</option>
+    </select>
+   </label>
+   <label>Brand<input id="f-brand" name="brand" placeholder="Whirlpool, LG, Samsung..."></label>
+   <label class="full">What's happening?<textarea id="f-issue" name="issue" placeholder="Leaking, not heating, making a noise, error code..."></textarea></label>
+   <label>ZIP code<input id="f-zip" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="10"></label>
+   <label>Best day for a visit
+    <select id="f-day" name="day">
+     <option>Any day</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option>
+    </select>
+   </label>
+   <button class="btn solid full" type="submit">Send request</button>
+   <p id="msg" class="full" role="status">We'll reply by phone or email during business hours.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="band">
+ <div class="wrap fgrid">
+  <div><b>AA Noor Enterprises LLC</b><br>Appliance repair and installation<br>Northern Virginia</div>
+  <div><b>Call</b><br><a href="tel:+15714668622">(571) 466-8622</a><br>Mon to Sat, 9:30 AM to 5 PM</div>
+  <div>© <span id="yr">2026</span> AA Noor Enterprises LLC</div>
+ </div>
+</footer>
+
+<a class="btn sun mobilecall" href="tel:+15714668622">Call (571) 466-8622</a>
+
+<script>
+{
+const icon = {
+ fridge:'<rect x="14" y="4" width="24" height="44" rx="4" fill="var(--zone)" stroke="var(--blue)" stroke-width="3"/><path d="M14 20h24M19 10v5M19 25v8" stroke="var(--blue)" stroke-width="3" stroke-linecap="round"/>',
+ washer:'<rect x="8" y="6" width="36" height="40" rx="5" fill="var(--zone)" stroke="var(--blue)" stroke-width="3"/><circle cx="26" cy="29" r="10" fill="none" stroke="var(--blue)" stroke-width="3"/><path d="M13 14h8" stroke="var(--blue)" stroke-width="3" stroke-linecap="round"/><path d="M19 31c3-2 5 2 7 0s5-2 7 0" stroke="#ffb400" stroke-width="2.5" fill="none" stroke-linecap="round"/>',
+ dryer:'<rect x="8" y="6" width="36" height="40" rx="5" fill="var(--zone)" stroke="var(--blue)" stroke-width="3"/><circle cx="26" cy="29" r="10" fill="none" stroke="var(--blue)" stroke-width="3"/><path d="M13 14h8M37 14h0" stroke="var(--blue)" stroke-width="3" stroke-linecap="round"/><path d="M22 25c2 2-2 4 0 6M28 25c2 2-2 4 0 6" stroke="#ffb400" stroke-width="2.5" fill="none" stroke-linecap="round"/>',
+ range:'<rect x="8" y="12" width="36" height="34" rx="4" fill="var(--zone)" stroke="var(--blue)" stroke-width="3"/><rect x="14" y="24" width="24" height="16" rx="2" fill="none" stroke="var(--blue)" stroke-width="3"/><path d="M17 8c-2-2 0-4 1-5 0 2 2 3 1 5M35 8c-2-2 0-4 1-5 0 2 2 3 1 5" stroke="#ffb400" stroke-width="2.5" fill="none" stroke-linecap="round"/>',
+ dish:'<rect x="8" y="6" width="36" height="40" rx="5" fill="var(--zone)" stroke="var(--blue)" stroke-width="3"/><path d="M8 16h36M14 11h6" stroke="var(--blue)" stroke-width="3" stroke-linecap="round"/><circle cx="20" cy="30" r="2.5" fill="#ffb400"/><circle cx="30" cy="34" r="2.5" fill="#ffb400"/><circle cx="32" cy="25" r="2" fill="#ffb400"/>',
+ micro:'<rect x="4" y="12" width="44" height="28" rx="4" fill="var(--zone)" stroke="var(--blue)" stroke-width="3"/><rect x="10" y="18" width="24" height="16" rx="2" fill="none" stroke="var(--blue)" stroke-width="3"/><path d="M40 19v2M40 26v2M40 33v1" stroke="#ffb400" stroke-width="3" stroke-linecap="round"/>',
+ install:'<path d="M14 38l14-14M30 22a8 8 0 1 0 6-12l-5 5-4-1-1-4 5-5" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 42l6-6" stroke="#ffb400" stroke-width="4" stroke-linecap="round"/>'
+};
+const services = [
+ ['fridge','Refrigerators','Not cooling, leaking, frosting up or noisy. Ice maker repair and replacement too.'],
+ ['washer','Washers','Won\u2019t drain, won\u2019t spin, leaks or stops mid-cycle, front and top loaders.'],
+ ['dryer','Dryers','No heat, long dry times, squeaks or a drum that won\u2019t turn.'],
+ ['range','Ovens and gas ranges','Burners that won\u2019t light, ovens that won\u2019t heat or hold temperature.'],
+ ['range','Electric stoves','Dead elements, faulty controls and cooktop problems.'],
+ ['dish','Dishwashers','Poor cleaning, standing water, leaks and error codes.'],
+ ['micro','Microwaves','Built-in and over-the-range units that stop heating or won\u2019t start.'],
+ ['install','Installation','New appliance in? We\u2019ll hook it up and make sure it runs properly.']
+];
+document.getElementById('svc').innerHTML = services.map(([i,t,d]) =>
+ `<article><svg viewBox="0 0 52 52" aria-hidden="true">${icon[i]}</svg><h3>${t}</h3><p>${d}</p></article>`).join('');
+
+const themes = [
+ ['Fixes that others couldn\u2019t','Several customers say we solved problems, like gas range repairs and ice maker replacements, after other companies had tried.'],
+ ['Knowledgeable technician','Reviewers often describe the technician as professional, personable and good at explaining the problem.'],
+ ['Fast and tidy','People mention same-day fixes and a clean work area when the job is done.'],
+ ['Honest about cost','Customers talk about transparent pricing and repairs that saved them from buying a new appliance.']
+];
+document.getElementById('themes').innerHTML = themes.map(([t,d]) => `<article><h3>${t}</h3><p>${d}</p></article>`).join('');
+
+const towns = ['Fairfax','Fairfax Station','Burke','Springfield','Clifton','Centreville','Chantilly','Lorton','Alexandria','Arlington','Reston','Herndon','Manassas','Woodbridge','Ashburn','Leesburg','Stafford'];
+document.getElementById('towns').innerHTML = towns.map(t => `<span>${t}</span>`).join('');
+
+const counties = [['Fairfax County','Fairfax, Burke, Springfield, Reston'],['Prince William County','Manassas, Woodbridge, Dale City'],['Loudoun County','Leesburg, Ashburn, Sterling'],['Arlington and Alexandria','Inside the Beltway'],['Stafford County','North Stafford']];
+document.getElementById('counties').innerHTML = counties.map(([c,t]) => `<div>${c}<small>${t}</small></div>`).join('');
+
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+// Estimate form. In the live site, replace the block marked SEND with a real handler
+// (email service, Formspree, or the Next.js API route). In this preview nothing is sent.
+const form = document.getElementById('form');
+const msg = document.getElementById('msg');
+form.addEventListener('submit', e => {
+ e.preventDefault();
+ const need = ['f-name','f-phone','f-appliance'].filter(id => !document.getElementById(id).value.trim());
+ if (need.length) {
+  msg.className = '';
+  msg.textContent = 'Please add your name, phone number and appliance.';
+  document.getElementById(need[0]).focus();
+  return;
+ }
+ // SEND: post the form data to the business's inbox here.
+ msg.className = 'ok';
+ msg.textContent = 'Preview only: this form isn\u2019t connected to an inbox yet, so nothing was sent. Please call (571) 466-8622.';
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
